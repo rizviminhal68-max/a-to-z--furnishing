@@ -3,7 +3,7 @@ import Hero from "./components/Hero";
 import TrustBar from "./components/TrustBar";
 import Services from "./components/Services";
 import WhyChooseUs from "./components/WhyChooseUs";
-import BeforeAfterGallery from "./components/BeforeAfterGallery";
+import Gallery from "./components/Gallery";
 import WorkProcess from "./components/WorkProcess";
 import ServiceAreas from "./components/ServiceAreas";
 import Testimonials from "./components/Testimonials";
@@ -30,7 +30,7 @@ export default function App() {
         <TrustBar />
         <Services />
         <WhyChooseUs />
-        <BeforeAfterGallery />
+        <Gallery />
         <WorkProcess />
         <ServiceAreas />
         <Testimonials />
