@@ -1,4 +1,4 @@
-import { FileText, Phone } from "lucide-react";
+import { Phone } from "lucide-react";
 import WhatsAppIcon from "./WhatsAppIcon";
 import { site } from "../lib/site";
 import { track } from "../lib/analytics";
@@ -7,38 +7,29 @@ import { whatsappHref } from "../lib/whatsapp";
 export default function FloatingCTA() {
   return (
     <>
-      <div className="fixed inset-x-0 bottom-0 z-40 border-t border-navy/10 bg-white/95 px-3 pb-[calc(env(safe-area-inset-bottom)+0.5rem)] pt-2 shadow-[0_-10px_30px_rgba(16,33,45,0.1)] backdrop-blur md:hidden">
-        <div className="grid grid-cols-3 gap-2">
-          <a
-            href={site.phoneHref}
-            onClick={() =>
-              track("phone_click", { location: "mobile_sticky_bar" })
-            }
-            className="flex h-12 items-center justify-center gap-1.5 rounded-xl bg-navy text-[13px] font-bold text-white active:scale-[0.99]"
-          >
-            <Phone className="h-4 w-4" aria-hidden="true" />
-            Call
-          </a>
-          <a
-            href={whatsappHref()}
-            target="_blank"
-            rel="noopener noreferrer"
-            onClick={() =>
-              track("whatsapp_click", { location: "mobile_sticky_bar" })
-            }
-            className="flex h-12 items-center justify-center gap-1.5 rounded-xl bg-whatsapp text-[13px] font-bold text-white active:scale-[0.99]"
-          >
-            <WhatsAppIcon className="h-4 w-4" />
-            WhatsApp
-          </a>
-          <a
-            href="#contact"
-            className="flex h-12 items-center justify-center gap-1.5 rounded-xl bg-orange text-[13px] font-bold text-navy-900 active:scale-[0.99]"
-          >
-            <FileText className="h-4 w-4" aria-hidden="true" />
-            Get Quote
-          </a>
-        </div>
+      <div className="fixed bottom-[calc(env(safe-area-inset-bottom)+1rem)] right-4 z-40 flex flex-col gap-3 md:hidden">
+        <a
+          href={site.phoneHref}
+          onClick={() =>
+            track("phone_click", { location: "mobile_floating_call" })
+          }
+          className="flex h-14 w-14 items-center justify-center rounded-full bg-orange text-navy-900 shadow-lift ring-1 ring-black/5 transition-transform active:scale-95"
+          aria-label={`Call ${site.name} on ${site.phoneDisplay}`}
+        >
+          <Phone className="h-6 w-6" aria-hidden="true" />
+        </a>
+        <a
+          href={whatsappHref()}
+          target="_blank"
+          rel="noopener noreferrer"
+          onClick={() =>
+            track("whatsapp_click", { location: "mobile_floating_whatsapp" })
+          }
+          className="flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-lift ring-1 ring-black/5 transition-transform active:scale-95"
+          aria-label="Chat with us on WhatsApp"
+        >
+          <WhatsAppIcon className="h-7 w-7" />
+        </a>
       </div>
 
       <a
