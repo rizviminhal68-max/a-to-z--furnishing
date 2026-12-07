@@ -6,7 +6,6 @@ import WhyChooseUs from "./components/WhyChooseUs";
 import Gallery from "./components/Gallery";
 import WorkProcess from "./components/WorkProcess";
 import ServiceAreas from "./components/ServiceAreas";
-import Testimonials from "./components/Testimonials";
 import FAQ from "./components/FAQ";
 import ContactForm from "./components/ContactForm";
 import FinalCTA from "./components/FinalCTA";
@@ -33,7 +32,6 @@ export default function App() {
         <Gallery />
         <WorkProcess />
         <ServiceAreas />
-        <Testimonials />
         <FAQ />
         <ContactForm />
         <FinalCTA />

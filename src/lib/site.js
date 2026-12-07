@@ -298,26 +298,6 @@ export const areas = [
   { name: "Nearby Gurugram locations", nearby: true },
 ];
 
-// Replace these placeholders with genuine, verified customer feedback before launch.
-// Never publish invented names, ratings or reviews.
-export const testimonials = [
-  {
-    text: "This space is reserved for a verified customer review about our sofa repair service.",
-    service: "Sofa Repair",
-    area: "New Palam Vihar",
-  },
-  {
-    text: "This space is reserved for a verified customer review about our sofa fabric and cushion replacement service.",
-    service: "Fabric & Cushion Replacement",
-    area: "Dwarka Expressway",
-  },
-  {
-    text: "This space is reserved for a verified customer review about our sofa renovation and recliner repair service.",
-    service: "Sofa Renovation",
-    area: "Palam Vihar",
-  },
-];
-
 export const faqs = [
   {
     question: "Do you provide sofa repair services in New Palam Vihar?",
