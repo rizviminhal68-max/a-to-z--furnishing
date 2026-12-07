@@ -158,16 +158,15 @@ export const benefits = [
   },
 ];
 
-// Final work photos only. Add images under public/images/gallery/ and set each
-// image path, for example "/images/gallery/sofa-1.jpg". Leave image empty to
-// show an illustration until the real photo is ready.
+// Final work photos. Images live in public/images/gallery/. To swap a photo,
+// replace the file or update its image path below.
 export const galleryItems = [
   {
     title: "Three-Seater Sofa Refresh",
     location: "New Palam Vihar",
     service: "Fabric Replacement",
     variant: "three-seater",
-    image: "",
+    image: "/images/gallery/gallery-1.jpg",
     imageAlt:
       "Completed three-seater sofa fabric replacement in New Palam Vihar",
   },
@@ -176,7 +175,7 @@ export const galleryItems = [
     location: "Dwarka Expressway",
     service: "Reupholstery",
     variant: "l-shape",
-    image: "",
+    image: "/images/gallery/gallery-2.jpg",
     imageAlt:
       "Completed L-shaped corner sofa reupholstery near Dwarka Expressway",
   },
@@ -185,7 +184,7 @@ export const galleryItems = [
     location: "Palam Vihar",
     service: "Recliner Repair",
     variant: "recliner",
-    image: "",
+    image: "/images/gallery/gallery-3.jpg",
     imageAlt: "Completed recliner sofa restoration in Palam Vihar",
   },
   {
@@ -193,7 +192,7 @@ export const galleryItems = [
     location: "Sector 21, Gurugram",
     service: "Reupholstery",
     variant: "three-seater",
-    image: "",
+    image: "/images/gallery/gallery-4.jpg",
     imageAlt: "Completed classic sofa reupholstery in Sector 21, Gurugram",
   },
   {
@@ -201,7 +200,7 @@ export const galleryItems = [
     location: "Sector 22, Gurugram",
     service: "Fabric Replacement",
     variant: "l-shape",
-    image: "",
+    image: "/images/gallery/gallery-5.jpg",
     imageAlt: "Completed corner sofa fabric replacement in Sector 22, Gurugram",
   },
   {
@@ -209,7 +208,7 @@ export const galleryItems = [
     location: "Sector 23, Gurugram",
     service: "Recliner Repair",
     variant: "recliner",
-    image: "",
+    image: "/images/gallery/gallery-6.jpg",
     imageAlt: "Completed recliner mechanism repair in Sector 23, Gurugram",
   },
   {
@@ -217,7 +216,7 @@ export const galleryItems = [
     location: "New Palam Vihar",
     service: "Foam Replacement",
     variant: "three-seater",
-    image: "",
+    image: "/images/gallery/gallery-7.jpg",
     imageAlt: "Completed sofa foam replacement in New Palam Vihar",
   },
   {
@@ -225,7 +224,7 @@ export const galleryItems = [
     location: "Dwarka Expressway",
     service: "Reupholstery",
     variant: "l-shape",
-    image: "",
+    image: "/images/gallery/gallery-8.jpg",
     imageAlt: "Completed L-shaped sofa reupholstery near Dwarka Expressway",
   },
   {
@@ -233,7 +232,7 @@ export const galleryItems = [
     location: "Palam Vihar",
     service: "Reupholstery",
     variant: "recliner",
-    image: "",
+    image: "/images/gallery/gallery-9.jpg",
     imageAlt: "Completed recliner upholstery makeover in Palam Vihar",
   },
   {
@@ -241,7 +240,7 @@ export const galleryItems = [
     location: "Sector 21, Gurugram",
     service: "Cushion Replacement",
     variant: "three-seater",
-    image: "",
+    image: "/images/gallery/gallery-10.jpg",
     imageAlt: "Completed sofa cushion replacement in Sector 21, Gurugram",
   },
   {
@@ -249,7 +248,7 @@ export const galleryItems = [
     location: "Sector 22, Gurugram",
     service: "Sofa Renovation",
     variant: "l-shape",
-    image: "",
+    image: "/images/gallery/gallery-11.jpg",
     imageAlt: "Completed corner sofa renovation in Sector 22, Gurugram",
   },
   {
@@ -257,7 +256,7 @@ export const galleryItems = [
     location: "Sector 23, Gurugram",
     service: "Recliner Repair",
     variant: "recliner",
-    image: "",
+    image: "/images/gallery/gallery-12.jpg",
     imageAlt: "Completed recliner sofa refresh in Sector 23, Gurugram",
   },
 ];
